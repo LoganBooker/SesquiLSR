@@ -90,7 +90,7 @@ Each test image is Lanczos-downsampled to the low-resolution size, encoded to a 
 | SDXL | 0.1484 | 0.4642 | 68% lower |
 | Flux | 0.1131 | 0.3212 | 65% lower |
 | Flux2 | 0.0766 | 0.1971 | 61% lower |
-| Wan 2.1 | 0.1046 | 0.2153 | 51% lower |
+| Wan 2.1 | 0.0999 | 0.2153 | 54% lower |
 
 ### SDXL comparison with other latent upscalers
 
