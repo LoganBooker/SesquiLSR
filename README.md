@@ -89,7 +89,7 @@ Each test image is Lanczos-downsampled to the low-resolution size, encoded to a 
 |---|---:|---:|---:|
 | SDXL | 0.1484 | 0.4642 | 68% lower |
 | Flux | 0.1131 | 0.3212 | 65% lower |
-| Flux2 | 0.0702 | 0.1971 | 64% lower |
+| Flux2 | 0.0766 | 0.1971 | 61% lower |
 | Wan 2.1 | 0.1046 | 0.2153 | 51% lower |
 
 ### SDXL comparison with other latent upscalers
@@ -122,7 +122,7 @@ Sesqui is capable of substantially cleaner output than the SDXL comparison table
 
 ![Flux2 quality comparison 2.0x](benchmark/images/flux2_quality_2.0x.png)
 
-At 2.0×, Sesqui scores LPIPS 0.1172 versus 0.3138 for bicubic latent upscaling (63% lower). Again, Sesqui favours perceptual detail (texture) over strict pixel accuracy (structure), hence the weaker reconstruction of the fine grid in the building image, but excellent results in the other three crops.
+At 2.0×, Sesqui scores LPIPS 0.1291 versus 0.3138 for bicubic latent upscaling (59% lower). Again, Sesqui favours perceptual detail (texture) over strict pixel accuracy (structure), hence the weaker reconstruction of the fine grid in the building image, but excellent results in the other three crops.
 
 ## Training
 
